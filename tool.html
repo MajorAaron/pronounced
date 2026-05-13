@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ceremony Script Generator — Pronounced</title>
+<meta name="description" content="Generate a personalized 12-minute wedding ceremony script in 30 seconds. Free, AI-powered, written for officiants.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="AI Ceremony Script Generator — Pronounced">
+<meta property="og:description" content="Generate a personalized wedding ceremony script in 30 seconds. Free for officiants.">
+<meta property="og:url" content="https://pronounced.majorsolutions.studio/tool.html">
+<meta property="og:type" content="website">
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_QLq1IyOJF3FIKXvF462tepbZqLj4hHUl5j3OkXE1ReT',{api_host:'https://us.i.posthog.com'});
+</script>
+</head>
+<body class="tool-page">
+
+<header class="tool-header">
+  <a href="/" class="brand">
+    <img src="/logo.svg" alt="" class="brand-logo" onerror="this.style.display='none'">
+    <span class="brand-name">Pronounced</span>
+  </a>
+  <nav class="tool-nav">
+    <a href="/" class="nav-link">About</a>
+    <a href="/#pricing" class="nav-link">Pricing</a>
+    <a href="/tool.html" class="nav-link active">Script Generator</a>
+  </nav>
+</header>
+
+<main class="tool-main">
+
+  <section class="tool-hero">
+    <span class="eyebrow">Free for officiants — no signup required</span>
+    <h1>AI Ceremony Script Generator</h1>
+    <p class="subhead">Tell us about the couple. We'll draft a personalized 12-minute ceremony in 30 seconds.</p>
+    <div class="badges-row">
+      <span class="xp-badge"><span class="xp-icon">★</span> +50 Aisle XP</span>
+      <span class="streak-badge"><span class="streak-icon">◈</span> Vow Streak builder</span>
+      <span class="score-badge"><span class="score-icon">▲</span> Counts toward Officiant Score</span>
+    </div>
+  </section>
+
+  <section class="tool-grid">
+
+    <form id="ceremony-form" class="ceremony-form card">
+      <h2 class="form-title">Couple Intake</h2>
+
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">Partner 1 name</span>
+          <input type="text" id="partner1" name="partner1" required placeholder="Alex">
+        </label>
+        <label class="field">
+          <span class="field-label">Partner 2 name</span>
+          <input type="text" id="partner2" name="partner2" required placeholder="Jordan">
+        </label>
+      </div>
+
+      <label class="field">
+        <span class="field-label">How did they meet? (1-3 sentences — give the AI something to work with)</span>
+        <textarea id="story" name="story" rows="3" required placeholder="They met at a friend's housewarming in Brooklyn in 2021. Alex spilled wine on Jordan's white shirt and offered to buy them a new one. Three years later, that shirt is framed in their hallway."></textarea>
+      </label>
+
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">Tone</span>
+          <select id="tone" name="tone" required>
+            <option value="romantic-traditional">Romantic & traditional</option>
+            <option value="warm-modern" selected>Warm & modern</option>
+            <option value="lighthearted-humorous">Lighthearted & humorous</option>
+            <option value="solemn-spiritual">Solemn & spiritual</option>
+            <option value="adventurous-outdoorsy">Adventurous & outdoorsy</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Faith / spiritual frame</span>
+          <select id="faith" name="faith" required>
+            <option value="secular" selected>Secular (non-religious)</option>
+            <option value="christian-non-denominational">Christian (non-denominational)</option>
+            <option value="interfaith">Interfaith</option>
+            <option value="jewish-light">Jewish (lighter touch)</option>
+            <option value="spiritual-not-religious">Spiritual but not religious</option>
+            <option value="catholic-light">Catholic (lighter touch)</option>
+            <option value="humanist">Humanist</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">Length</span>
+          <select id="length" name="length" required>
+            <option value="6">~6 minutes (elopement)</option>
+            <option value="12" selected>~12 minutes (standard)</option>
+            <option value="18">~18 minutes (full ceremony)</option>
+          </select>
+        </label>
+        <label class="field checkbox-field">
+          <input type="checkbox" id="rings" name="rings" checked>
+          <span class="field-label">Include ring exchange</span>
+        </label>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Must include (optional — pets, family members, inside jokes, readings)</span>
+        <input type="text" id="must_include" name="must_include" placeholder="e.g., their golden retriever Penny is the ring bearer">
+      </label>
+
+      <label class="field">
+        <span class="field-label">Email (we'll send you the script + 3 follow-up tips)</span>
+        <input type="email" id="email" name="email" required placeholder="you@youroffice.com">
+      </label>
+
+      <button type="submit" class="cta-button" id="generate-btn">
+        <span class="btn-text">Generate Ceremony Script</span>
+        <span class="btn-xp">+50 XP</span>
+      </button>
+
+      <p class="form-disclaimer">Always review and personalize before reading aloud. Pronounced gives you a strong draft — you give it your voice.</p>
+    </form>
+
+    <aside class="result-pane card" id="result-pane" aria-live="polite">
+      <div class="result-empty" id="result-empty">
+        <div class="placeholder-art">
+          <div class="placeholder-ring"></div>
+          <div class="placeholder-ring placeholder-ring-2"></div>
+        </div>
+        <p class="placeholder-text">Your draft will appear here.</p>
+        <p class="placeholder-sub">Average generation time: 18 seconds.</p>
+
+        <div class="streak-card">
+          <div class="streak-card-title">Today's Officiant Leaderboard</div>
+          <ol class="streak-list">
+            <li><span class="rank">1</span><span class="name">Reverend M., NJ</span><span class="score">94</span></li>
+            <li><span class="rank">2</span><span class="name">Pastor T., CA</span><span class="score">91</span></li>
+            <li><span class="rank">3</span><span class="name">Celebrant R., NY</span><span class="score">88</span></li>
+            <li class="you"><span class="rank">—</span><span class="name">You (sign up to climb)</span><span class="score">?</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="result-loading hidden" id="result-loading">
+        <div class="spinner"></div>
+        <p>Drafting your ceremony…</p>
+        <p class="loading-sub">Crafting an opening, vows, and a pronouncement worthy of <span id="loading-names">your couple</span>.</p>
+      </div>
+
+      <div class="result-content hidden" id="result-content">
+        <div class="result-header">
+          <h2 id="result-title">Ceremony Script</h2>
+          <div class="result-actions">
+            <button class="ghost-btn" id="copy-btn" type="button">Copy</button>
+            <button class="ghost-btn" id="print-btn" type="button">Print</button>
+            <button class="ghost-btn" id="share-btn" type="button">Share</button>
+          </div>
+        </div>
+        <div class="xp-earned-banner">
+          <span class="xp-large">+50 XP</span>
+          <span class="xp-label">Aisle XP earned · 1 ceremony toward your next badge</span>
+        </div>
+        <article class="script-output" id="script-output"></article>
+        <div class="result-footer">
+          <p><strong>Want to keep your scripts, track Vow Streaks, and earn an Officiant Score?</strong></p>
+          <a href="/" class="cta-button-small">Join Pronounced (early access)</a>
+        </div>
+      </div>
+
+      <div class="result-error hidden" id="result-error">
+        <p>Something went sideways. The AI took a quick break — give it another try in a moment.</p>
+        <button class="ghost-btn" type="button" onclick="document.getElementById('result-error').classList.add('hidden'); document.getElementById('result-empty').classList.remove('hidden');">Reset</button>
+      </div>
+    </aside>
+
+  </section>
+
+  <section class="tool-footer-cta">
+    <h3>This is one feature. Pronounced is the rest.</h3>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="feature-icon">◈</div>
+        <h4>Vow Streaks</h4>
+        <p>Officiate every weekend → unlock streak multipliers and badges.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">★</div>
+        <h4>Aisle XP</h4>
+        <p>Earn XP per ceremony. Harder ones (multilingual, beach, interfaith) score more.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">▲</div>
+        <h4>Officiant Score</h4>
+        <p>A public 0-100 score couples can find. Built from response time, on-time delivery, and ratings.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <h4>Couple Intake Forms</h4>
+        <p>Send couples a 5-question form. Their answers autopopulate the script generator.</p>
+      </div>
+    </div>
+    <a href="/" class="cta-button">See the full product →</a>
+  </section>
+
+</main>
+
+<footer class="tool-footnote">
+  <p>Built by <a href="https://majorsolutions.studio">Major Solutions Studio</a> · <a href="/">Pronounced home</a></p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
